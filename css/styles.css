@@ -257,6 +257,7 @@ button { font: inherit; color: inherit; }
 #form textarea { resize: vertical; min-height: 96px; }
 #form input:focus, #form select:focus, #form textarea:focus { border-color: var(--text); outline: none; box-shadow: 0 0 0 3px rgba(255, 209, 102, .5); }
 #form .btn { margin-top: 8px; }
+.form-nota { color: var(--muted, #9aa3ad); font-size: 13px; margin: 6px 0 0; }
 .error { color: var(--red-text); min-height: 1.4em; margin: 4px 0 0; font-size: 14px; }
 
 /* ---------- Pie ---------- */

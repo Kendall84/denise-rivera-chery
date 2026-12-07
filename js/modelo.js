@@ -1,4 +1,4 @@
-/* Página de detalle: modelo.html?m=<slug>&v=<versión> */
+/* Página de detalle: <slug>.html (generada) o modelo.html?m=<slug>, con &v=<versión> opcional */
 (function () {
   "use strict";
   const { t, tx, el, picture } = App;
@@ -6,7 +6,7 @@
   const SECCIONES = [["motor", "secMotor"], ["seguridad", "secSeguridad"], ["interior", "secInterior"], ["exterior", "secExterior"]];
   const DIMS = ["largo", "ancho", "alto", "entre_ejes", "maletero", "peso", "cajon"];
   const params = new URLSearchParams(location.search);
-  const slug = (params.get("m") || "").replace(/[^a-z0-9-]/g, "");
+  const slug = (params.get("m") || document.body.dataset.modelo || "").replace(/[^a-z0-9-]/g, "");
   let datos, m, version, galeriaIdx = 0;
 
   const $ = id => document.getElementById(id);
@@ -25,7 +25,7 @@
     const urlImg = new URL("img/modelos/" + m.slug + "/" + img0.id + "-" + img0.jpg + ".jpg", location.href).href;
     set('meta[property="og:image"]', "content", urlImg);
     set('meta[name="twitter:image"]', "content", urlImg);
-    set('link[rel="canonical"]', "href", new URL("modelo.html?m=" + m.slug, location.href).href);
+    set('link[rel="canonical"]', "href", new URL(m.slug + ".html", location.href).href);
     let ld = document.getElementById("ld-modelo");
     if (!ld) { ld = document.createElement("script"); ld.type = "application/ld+json"; ld.id = "ld-modelo"; document.head.appendChild(ld); }
     ld.textContent = JSON.stringify({
@@ -184,7 +184,7 @@
     const lista = otros.filter(x => x.categoria === m.categoria).concat(otros.filter(x => x.categoria !== m.categoria)).slice(0, 3);
     lista.forEach(x => {
       const a = el("a", "rel-card");
-      a.href = "modelo.html?m=" + x.slug;
+      a.href = x.slug + ".html";
       a.appendChild(picture(x.slug, x.imagenes[0], { sizes: "(max-width: 700px) 100vw, 360px", alt: "" }));
       const b = el("div", "rel-body");
       b.append(el("span", "tag tag-" + x.categoria, t(CATS[x.categoria])), el("strong", null, x.nombre), el("span", "rel-tipo", tx(x.tipo)));

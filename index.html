@@ -14,6 +14,10 @@
 <meta property="og:title" content="Denise Rivera | Asesora de ventas Chery">
 <meta property="og:description" content="10 modelos Chery, iCAR e iCAUR con fotos y fichas por versión. Cotiza por WhatsApp.">
 <meta property="og:image" content="https://kendall84.github.io/denise-rivera-chery/img/modelos/tiggo-8-pro/exterior-frente-1200.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="762">
+<meta property="og:image:alt" content="Chery Tiggo 8 Pro">
+<meta property="og:site_name" content="Denise Rivera, asesora Chery">
 <meta property="og:url" content="https://kendall84.github.io/denise-rivera-chery/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Denise Rivera | Asesora de ventas Chery">
@@ -107,7 +111,7 @@
       <h2><span data-i18n="visorTitle">Míralo desde varios ángulos</span>: Tiggo 2 Pro Max</h2>
     </div>
     <div class="visor" id="visor"></div>
-    <p class="visor-link"><a class="link" href="modelo.html?m=tiggo-2-pro-max" data-i18n="verDetalle">Ver detalle</a></p>
+    <p class="visor-link"><a class="link" href="tiggo-2-pro-max.html" data-i18n="verDetalle">Ver detalle</a></p>
   </section>
 
   <section class="block block-alt" id="denise">
@@ -170,10 +174,25 @@
         <input id="n" name="nombre" maxlength="60" autocomplete="name" required>
         <label for="m" data-i18n="fModelo">Modelo que te interesa</label>
         <select id="m" name="modelo"></select>
+        <label for="pago" data-i18n="fPago">¿Cómo piensas pagarlo?</label>
+        <select id="pago" name="pago" required>
+          <option value="" data-i18n="fElegir">Elige una opción</option>
+          <option value="fPagoContado" data-i18n="fPagoContado">De contado</option>
+          <option value="fPagoFinan" data-i18n="fPagoFinan">Con financiamiento</option>
+          <option value="fPagoNoSe" data-i18n="fPagoNoSe">Todavía no sé</option>
+        </select>
+        <label for="cuando" data-i18n="fCuando">¿Para cuándo lo necesitas?</label>
+        <select id="cuando" name="cuando" required>
+          <option value="" data-i18n="fElegir">Elige una opción</option>
+          <option value="fCuandoYa" data-i18n="fCuandoYa">Este mes</option>
+          <option value="fCuando3" data-i18n="fCuando3">En 1 a 3 meses</option>
+          <option value="fCuandoMas" data-i18n="fCuandoMas">Solo estoy viendo opciones</option>
+        </select>
         <label for="msg" data-i18n="fMensaje">¿Qué te gustaría saber? (opcional)</label>
         <textarea id="msg" name="mensaje" rows="3" maxlength="300"></textarea>
         <p id="error" class="error" role="alert"></p>
         <button type="submit" class="btn btn-wa" data-i18n="fEnviar">Enviar por WhatsApp</button>
+        <p class="form-nota" data-i18n="fPrivacidad">Tus datos no se guardan en esta página: solo van en el mensaje de WhatsApp que tú le envías a Denise.</p>
       </form>
     </div>
   </section>

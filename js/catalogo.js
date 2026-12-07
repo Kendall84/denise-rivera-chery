@@ -23,7 +23,7 @@
   function tarjeta(m) {
     const a = el("article", "card");
     const link = el("a", "card-media");
-    link.href = "modelo.html?m=" + encodeURIComponent(m.slug);
+    link.href = encodeURIComponent(m.slug) + ".html";
     link.setAttribute("aria-label", t("verDetalle") + ": " + m.nombre);
     link.tabIndex = -1;
     link.appendChild(picture(m.slug, m.imagenes[0], { sizes: "(max-width: 700px) 100vw, (max-width: 1100px) 50vw, 400px" }));
