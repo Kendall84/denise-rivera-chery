@@ -7,7 +7,7 @@
                 Ejemplo: { nombre: "María G.", modelo: "Tiggo 4", texto: { es: "…", en: "…" } }   */
 const DENISE = {
   whatsapp: "50661569164",
-  foto: "",
+  foto: "img/denise/denise.webp",
   zona: { es: "", en: "" },
   horario: { es: "9:00 a. m. a 6:00 p. m.", en: "9:00 a.m. to 6:00 p.m." },
   experiencia: { es: "10 años · más de 1000 autos vendidos", en: "10 years · over 1,000 cars sold" },
@@ -132,7 +132,8 @@ const App = (function () {
     if (foto) {
       foto.textContent = "";
       if (DENISE.foto) {
-        const im = el("img"); im.src = DENISE.foto; im.alt = "Denise Rivera"; im.width = 480; im.height = 600; im.loading = "lazy";
+        foto.removeAttribute("aria-hidden");
+        const im = el("img"); im.src = DENISE.foto; im.alt = t("denFotoAlt"); im.width = 408; im.height = 510; im.loading = "lazy";
         foto.appendChild(im);
       } else {
         foto.appendChild(el("span", "monograma", "DR"));
@@ -150,7 +151,7 @@ const App = (function () {
       lista.hidden = !lista.children.length;
     };
     pintar();
-    document.addEventListener("idioma-cambiado", pintar);
+    document.addEventListener("idioma-cambiado", () => { pintar(); const im = foto && foto.querySelector("img"); if (im) im.alt = t("denFotoAlt"); });
     iniciarRedes();
     iniciarTestimonios();
   }

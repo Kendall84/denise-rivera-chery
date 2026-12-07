@@ -62,6 +62,7 @@
       girar: "Girar el carro",
 
       denTitle: "Sobre Denise",
+      denFotoAlt: "Denise Rivera, asesora de ventas Chery, con el uniforme de Grupo Coricar",
       denLead: "Soy Denise Rivera, asesora de ventas Chery. En 10 años he vendido más de 1000 autos, y mi trabajo es que compres el carro que de verdad te sirve, con la información clara y sin vueltas.",
       denFrase: "Te acompaño desde la cotización hasta que sales con tu Chery.",
       redesTitle: "Sígueme en redes",
@@ -228,6 +229,7 @@
       girar: "Turn the car",
 
       denTitle: "About Denise",
+      denFotoAlt: "Denise Rivera, Chery sales advisor, wearing her Grupo Coricar uniform",
       denLead: "I'm Denise Rivera, a Chery sales advisor. I've sold over 1,000 cars in 10 years, and my job is to help you buy the car that really fits you, with clear information and no runaround.",
       denFrase: "I'll be with you from the first quote until you drive off in your Chery.",
       redesTitle: "Follow me",
