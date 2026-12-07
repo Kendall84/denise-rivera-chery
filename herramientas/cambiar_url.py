@@ -2,7 +2,7 @@
 """Cambia la dirección pública del sitio en todos los archivos.
 
 Uso (desde la raíz del repo):
-    python3 herramientas/cambiar_url.py https://denise-rivera-chery.pages.dev/
+    python3 herramientas/cambiar_url.py https://denisse-rivera-chery.pages.dev/
 
 Reemplaza la dirección vieja (GitHub Pages) en canonical, og:url, og:image,
 twitter:image, datos estructurados, sitemap.xml, robots.txt y el generador
