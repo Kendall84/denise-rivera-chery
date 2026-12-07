@@ -7,7 +7,7 @@
                 Ejemplo: { nombre: "María G.", modelo: "Tiggo 4", texto: { es: "…", en: "…" } }   */
 const DENISE = {
   whatsapp: "50661569164",
-  foto: "",
+  foto: "img/denise/denise.webp",
   zona: { es: "", en: "" },
   horario: { es: "9:00 a. m. a 6:00 p. m.", en: "9:00 a.m. to 6:00 p.m." },
   experiencia: { es: "10 años · más de 1000 autos vendidos", en: "10 years · over 1,000 cars sold" },
@@ -113,20 +113,27 @@ const App = (function () {
       const mensaje = form.mensaje.value.replace(/[\u0000-\u0009\u000b-\u001f\u007f]/g, "").trim().slice(0, 300);
       const m = modelos.find(x => x.slug === sel.value);
       if (nombre.length < 2) { error.textContent = t("errNombre"); form.nombre.focus(); return; }
+      const OPC = /^f(Pago|Cuando)[A-Za-z0-9]+$/;
+      const pago = form.pago && OPC.test(form.pago.value) ? form.pago.value : "";
+      const cuando = form.cuando && OPC.test(form.cuando.value) ? form.cuando.value : "";
+      if (form.pago && !pago) { error.textContent = t("errPago"); form.pago.focus(); return; }
+      if (form.cuando && !cuando) { error.textContent = t("errCuando"); form.cuando.focus(); return; }
       if (!numeroValido) { error.textContent = t("errNumero"); return; }
       error.textContent = "";
       const base = m ? t("msgForm", { nombre: nombre, modelo: m.nombre }) : t("msgFormOtro", { nombre: nombre });
-      window.open(linkWA(base + (mensaje ? " " + mensaje : "")), "_blank", "noopener,noreferrer");
+      const filtro = pago && cuando ? " " + t("msgFiltro", { pago: t(pago), cuando: t(cuando) }) : "";
+      window.open(linkWA(base + filtro + (mensaje ? " " + mensaje : "")), "_blank", "noopener,noreferrer");
     });
   }
 
-  /* Sección "Sobre Denise": foto o iniciales, y datos solo si están llenos */
+  /* Sección "Sobre Dennise": foto o iniciales, y datos solo si están llenos */
   function iniciarDenise() {
     const foto = document.getElementById("denise-foto");
     if (foto) {
       foto.textContent = "";
       if (DENISE.foto) {
-        const im = el("img"); im.src = DENISE.foto; im.alt = "Denise Rivera"; im.width = 480; im.height = 600; im.loading = "lazy";
+        foto.removeAttribute("aria-hidden");
+        const im = el("img"); im.src = DENISE.foto; im.alt = t("denFotoAlt"); im.width = 408; im.height = 510; im.loading = "lazy";
         foto.appendChild(im);
       } else {
         foto.appendChild(el("span", "monograma", "DR"));
@@ -144,7 +151,7 @@ const App = (function () {
       lista.hidden = !lista.children.length;
     };
     pintar();
-    document.addEventListener("idioma-cambiado", pintar);
+    document.addEventListener("idioma-cambiado", () => { pintar(); const im = foto && foto.querySelector("img"); if (im) im.alt = t("denFotoAlt"); });
     iniciarRedes();
     iniciarTestimonios();
   }
