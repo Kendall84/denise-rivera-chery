@@ -126,7 +126,7 @@ const App = (function () {
     });
   }
 
-  /* Sección "Sobre Denisse": foto o iniciales, y datos solo si están llenos */
+  /* Sección "Sobre Dennise": foto o iniciales, y datos solo si están llenos */
   function iniciarDenise() {
     const foto = document.getElementById("denise-foto");
     if (foto) {

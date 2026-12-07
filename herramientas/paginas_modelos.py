@@ -31,8 +31,8 @@ for m in datos["modelos"]:
     slug = m["slug"]
     if not re.fullmatch(r"[a-z0-9-]+", slug):
         raise SystemExit("slug inválido: " + slug)
-    titulo = m["nombre"] + " | Denisse Rivera, asesora Chery"
-    desc = m["resumen"]["es"] + " Cotiza por WhatsApp con Denisse Rivera."
+    titulo = m["nombre"] + " | Dennise Rivera, asesora Chery"
+    desc = m["resumen"]["es"] + " Cotiza por WhatsApp con Dennise Rivera."
     img = m["imagenes"][0]
     url_img = SITIO + "img/modelos/" + slug + "/" + img["id"] + "-" + str(img["jpg"]) + ".jpg"
     url = SITIO + slug + ".html"
