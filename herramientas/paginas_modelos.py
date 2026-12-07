@@ -13,7 +13,7 @@ import pathlib
 import re
 
 RAIZ = pathlib.Path(__file__).resolve().parent.parent
-SITIO = "https://kendall84.github.io/denise-rivera-chery/"
+SITIO = "https://dennise-rivera-chery.pages.dev/"
 
 plantilla = (RAIZ / "modelo.html").read_text(encoding="utf-8")
 datos = json.loads((RAIZ / "data" / "modelos.json").read_text(encoding="utf-8"))
