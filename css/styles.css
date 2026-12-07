@@ -1,4 +1,4 @@
-/* Denise Rivera · Asesora de ventas Chery — tema oscuro */
+/* Denisse Rivera · Asesora de ventas Chery — tema oscuro */
 @font-face {
   font-family: "Sora";
   src: url("../fonts/sora.woff2") format("woff2");
@@ -201,7 +201,7 @@ button { font: inherit; color: inherit; }
 .visor-ayuda { color: var(--muted); font-size: 14px; margin: 8px 2px 0; }
 .visor-link { margin-top: 16px; }
 
-/* ---------- Sobre Denise ---------- */
+/* ---------- Sobre Denisse ---------- */
 .denise { display: grid; grid-template-columns: minmax(200px, 340px) 1fr; gap: clamp(24px, 5vw, 64px); align-items: center; }
 .denise-foto { aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; background: linear-gradient(145deg, #2a1117, var(--surface-2)); border: 1px solid var(--line); display: grid; place-items: center; }
 .denise-foto img { width: 100%; height: 100%; object-fit: cover; }
