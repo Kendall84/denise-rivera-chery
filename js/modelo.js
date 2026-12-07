@@ -12,7 +12,7 @@
   const $ = id => document.getElementById(id);
 
   function setMeta() {
-    const titulo = m.nombre + " | Denisse Rivera, asesora Chery";
+    const titulo = m.nombre + " | Dennise Rivera, asesora Chery";
     const desc = tx(m.resumen);
     document.title = titulo;
     const set = (sel, attr, val) => { const e = document.querySelector(sel); if (e) e.setAttribute(attr, val); };

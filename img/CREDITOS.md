@@ -17,7 +17,7 @@ redimensionaron a 640, 1200 y 1920 px (WebP calidad 80, con un JPG de respaldo).
 | iCAR 03 Expedition | Ficha técnica de Grupo Coricar (`iCAR-03-Expedition-ft.pdf`) |
 | HIMLA | Ficha técnica de Grupo Coricar (`F.T-HIMLA.pdf`) |
 
-**Pendiente:** Denisse debe confirmar con Grupo Coricar que puede usar estas imágenes y
+**Pendiente:** Dennise debe confirmar con Grupo Coricar que puede usar estas imágenes y
 especificaciones en su sitio personal.
 
 ## Vista 360°

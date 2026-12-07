@@ -120,13 +120,13 @@ const App = (function () {
     });
   }
 
-  /* Sección "Sobre Denisse": foto o iniciales, y datos solo si están llenos */
+  /* Sección "Sobre Dennise": foto o iniciales, y datos solo si están llenos */
   function iniciarDenise() {
     const foto = document.getElementById("denise-foto");
     if (foto) {
       foto.textContent = "";
       if (DENISE.foto) {
-        const im = el("img"); im.src = DENISE.foto; im.alt = "Denisse Rivera"; im.width = 480; im.height = 600; im.loading = "lazy";
+        const im = el("img"); im.src = DENISE.foto; im.alt = "Dennise Rivera"; im.width = 480; im.height = 600; im.loading = "lazy";
         foto.appendChild(im);
       } else {
         foto.appendChild(el("span", "monograma", "DR"));
