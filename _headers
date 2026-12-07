@@ -1,0 +1,19 @@
+# Encabezados de seguridad para Cloudflare Pages (GitHub Pages ignora este archivo).
+# La CSP es la misma que ya está en las páginas como meta tag; aquí se suma
+# frame-ancestors, que solo funciona como encabezado real.
+/*
+  Content-Security-Policy: default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; connect-src 'self'; form-action 'none'; base-uri 'self'; object-src 'none'; frame-src 'none'; frame-ancestors 'none'
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=()
+
+# Las vistas previas de cada cambio (xxxx.proyecto.pages.dev) no deben salir en Google.
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+# Carpetas internas que no son parte del sitio.
+/docs/*
+  X-Robots-Tag: noindex
+/herramientas/*
+  X-Robots-Tag: noindex
